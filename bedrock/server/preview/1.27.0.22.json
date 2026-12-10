@@ -1,0 +1,26 @@
+{
+    "binaries": {
+        "windows": {
+            "file_name": "bedrock-server-1.27.0.22.zip",
+            "file_size": 106034793,
+            "version": "1.27.0.22",
+            "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.22.zip",
+            "os": "windows",
+            "release_type": "preview",
+            "last_modified_unix": 1796834284,
+            "file_hash": "a3a689e82b982a73ab0891c7df03fc888b65d7c5273af14ad273b11aa1c05f72",
+            "file_executable_hash": "1130f4199bf9663c7dc77afe5e52e5afd845f74b59d92b931e3911a1f145f699"
+        },
+        "linux": {
+            "file_name": "bedrock-server-1.27.0.22.zip",
+            "file_size": 101967456,
+            "version": "1.27.0.22",
+            "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.22.zip",
+            "os": "linux",
+            "release_type": "preview",
+            "last_modified_unix": 1796834365,
+            "file_hash": "98eb509f510a5969f4a6da0fb29deb1215f8709b67702709d551ad18db3b6359",
+            "file_executable_hash": "330995ff05427a473d7fbc7a19f00f3419b3a06170e424e93d6314bdba7d48d6"
+        }
+    }
+}
